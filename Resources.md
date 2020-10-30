@@ -7,3 +7,4 @@
 - https://github.com/libp2p/go-libp2p-examples/tree/master/pubsub/chat
 - https://github.com/libp2p/specs/blob/master/rendezvous/README.md
 - https://github.com/ipfs/go-ipfs/blob/master/core/bootstrap/bootstrap.go
+- **Complete Concept Reference**: https://simpleaswater.com/libp2p/
