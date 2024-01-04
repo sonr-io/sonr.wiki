@@ -14,7 +14,6 @@
 	- [Add a redirect](#add-a-redirect)
 	- [Federated docs](#federated-docs)
 - [Community channels](#community-channels)
-- [Contributors](#contributors)
 
 ## Getting started
 
@@ -183,9 +182,3 @@ Some things to consider:
 ## Community channels
 
 If you are stuck somewhere or have any questions, join our [Discord Community Server](https://discord.supabase.com/) or the [Github Discussions](https://github.com/supabase/supabase/discussions). We are here to help!
-
-## Contributors
-
-<a href="https://github.com/supabase/supabase/graphs/contributors">
-   <img src="https://contributors.deno.dev/supabase/supabase?height=1200&width=1200&count=90" width="1200" height="1200" alt="contributors">
-</a>
