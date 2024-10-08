@@ -1,1 +1,9 @@
-# 1. `x/did`
+# `x/did`
+
+# `x/macaroon`
+
+# `x/oracle`
+
+# `x/service`
+
+# `x/vault`
