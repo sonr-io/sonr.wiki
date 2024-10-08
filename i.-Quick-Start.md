@@ -1,27 +1,9 @@
-- [Getting started](#getting-started)
-	- [Install dependencies](#install-dependencies)
-- [Codespace development](#codespace-development)
-- [Local development](#local-development)
-	- [Fork the repository](#fork-the-repository)
-	- [Clone the repo](#clone-the-repo)
-	- [Running turborepo](#running-turborepo)
-		- [Running sites individually](#running-sites-individually)
-		- [Shared components](#shared-components)
-		- [Installing packages](#installing-packages)
-		- [New Sonr docs](#new-sonr-docs)
-- [Create a pull request](#create-a-pull-request)
-- [Common tasks](#common-tasks)
-	- [Add a redirect](#add-a-redirect)
-	- [Federated docs](#federated-docs)
-- [Community channels](#community-channels)
-
-## Getting started
-
+## 1. Installation
 Thank you for expressing your interest in [Sonr](https://sonr.io) and your willingness to contribute!
 
 To ensure a positive and inclusive environment, we kindly request you to read our [code of conduct](https://github.com/supabase/.github/blob/main/CODE_OF_CONDUCT.md). Additionally, we encourage you to explore the existing [issues](https://github.com/supabase/supabase/issues) to see how you can make a meaningful impact. This document will guide you through the process of setting up your development environment, enabling you to successfully build and test [Sonr](https://sonr.io).
 
-### Install dependencies
+### Download Dependencies
 
 You will need to install and configure the following dependencies on your machine to build [Sonr](https://sonr.io):
 
@@ -37,13 +19,13 @@ sh scripts/install.sh                               # Install dependencies
 task                                                # Display the available commands
 ```
 
-## Codespace development
+## 2. Codespace development
 
 You can also use GitHub Codespaces to develop Sonr. To get started, click the button below:
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/sonr-io/core)
 
-## Local development
+## 3. Local development
 
 You need to set the following environment variables to run the blockchain:
 
@@ -143,7 +125,7 @@ Now when you run a local development docs server you will see the new docs site.
 
 ---
 
-## Create a pull request
+## 4. Create a pull request
 
 After making your changes, open a pull request (PR). Once you submit your pull request, others from the Sonr team/community will review it with you.
 
@@ -151,7 +133,7 @@ If you have an issue, like a merge conflict, or don't know how to open a pull re
 
 ---
 
-## Common tasks
+## 5. Common tasks
 
 ### Add a redirect
 
@@ -179,6 +161,6 @@ Some things to consider:
 
 ---
 
-## Community channels
+## 6. Community channels
 
 If you are stuck somewhere or have any questions, join our [Discord Community Server](https://discord.supabase.com/) or the [Github Discussions](https://github.com/supabase/supabase/discussions). We are here to help!
