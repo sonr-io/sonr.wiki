@@ -1,4 +1,4 @@
-## 1. Installation
+# 1. Installation
 
 Thank you for expressing your interest in [Sonr](https://sonr.io) and your willingness to contribute!
 
@@ -20,13 +20,13 @@ sh scripts/install.sh                               # Install dependencies
 task                                                # Display the available commands
 ```
 
-## 2. Codespace development
+# 2. Codespace development
 
 You can also use GitHub Codespaces to develop Sonr. To get started, click the button below:
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/sonr-io/core)
 
-## 3. Local development
+# 3. Local development
 
 You need to set the following environment variables to run the blockchain:
 
@@ -43,11 +43,11 @@ We are in the process of migrating this repository to monorepo, using [Turborepo
 
 Eventually, all the apps will be run using [Turborepo](https://turborepo.org/docs), which will significantly improve the developer workflow.
 
-### Fork the repository
+## Fork the repository
 
 To contribute code to [Sonr](https://sonr.io), you must fork the [Sonr Repository](https://github.com/supabase/supabase).
 
-### Clone the repo
+## Clone the repo
 
 1. Clone your GitHub forked repository:
 
@@ -61,7 +61,7 @@ To contribute code to [Sonr](https://sonr.io), you must fork the [Sonr Repositor
    cd supabase
    ```
 
-### Running turborepo
+## Running turborepo
 
 [Sonr](https://sonr.io) uses [Turborepo](https://turborepo.org/docs) to manage and run this monorepo.
 
@@ -85,7 +85,7 @@ Then visit, and edit, any of the following sites:
 | [supabase.com/dashboard](https://sonr.io/dashboard) | `/studio`    | studio     | Studio dashboard                     | <http://localhost:8082>      |
 | [supabase.com/docs](https://sonr.io/docs)           | `/apps/docs` | docs       | Guides and Reference (Next.js based) | <http://localhost:3001/docs> |
 
-#### Running sites individually
+### Running sites individually
 
 You can run any of the sites individually by using the scope name. For example:
 
@@ -93,7 +93,7 @@ You can run any of the sites individually by using the scope name. For example:
 npm run dev:www
 ```
 
-#### Shared components
+### Shared components
 
 The monorepo has a set of shared components under `/packages`:
 
@@ -102,7 +102,7 @@ The monorepo has a set of shared components under `/packages`:
 - `/packages/spec`: Generates documentation using spec files.
 - `/packages/tsconfig`: Shared Typescript settings
 
-#### Installing packages
+### Installing packages
 
 Installing a package with NPM workspaces requires you to add the `-w` flag to tell NPM which workspace you want to install into. Do not install dependencies in their local folder, install them from the route using the `-w` flag.
 
@@ -116,7 +116,7 @@ For example:
 
 You do not need to install `devDependencies` in each workspace. These can all be installed in the root package.
 
-#### New Sonr docs
+### New Sonr docs
 
 Following the changes to the [Sonr docs](https://sonr.io/blog/new-supabase-docs-built-with-nextjs) the following is needed to run the new docs locally:
 
@@ -126,7 +126,7 @@ Now when you run a local development docs server you will see the new docs site.
 
 ---
 
-## 4. Create a pull request
+# 4. Create a pull request
 
 After making your changes, open a pull request (PR). Once you submit your pull request, others from the Sonr team/community will review it with you.
 
@@ -134,15 +134,15 @@ If you have an issue, like a merge conflict, or don't know how to open a pull re
 
 ---
 
-## 5. Common tasks
+# 5. Common tasks
 
-### Add a redirect
+## Add a redirect
 
 Create a new entry in the [`redirects.js`](https://github.com/supabase/supabase/blob/master/apps/www/lib/redirects.js) file in our main site.
 
 ---
 
-### Federated docs
+## Federated docs
 
 We support "federating" docs, meaning doc content can come directly from external repos other than [`supabase/supabase`](https://github.com/supabase/supabase).
 
@@ -162,6 +162,6 @@ Some things to consider:
 
 ---
 
-## 6. Community channels
+# 6. Community channels
 
 If you are stuck somewhere or have any questions, join our [Discord Community Server](https://discord.supabase.com/) or the [Github Discussions](https://github.com/supabase/supabase/discussions). We are here to help!
