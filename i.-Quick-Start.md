@@ -1,4 +1,5 @@
 ## 1. Installation
+
 Thank you for expressing your interest in [Sonr](https://sonr.io) and your willingness to contribute!
 
 To ensure a positive and inclusive environment, we kindly request you to read our [code of conduct](https://github.com/supabase/.github/blob/main/CODE_OF_CONDUCT.md). Additionally, we encourage you to explore the existing [issues](https://github.com/supabase/supabase/issues) to see how you can make a meaningful impact. This document will guide you through the process of setting up your development environment, enabling you to successfully build and test [Sonr](https://sonr.io).
@@ -14,7 +15,7 @@ You will need to install and configure the following dependencies on your machin
 You can setup your macOS or Linux machine to be ready for local development with these steps:
 
 ```sh
-git clone https://github.com/sonrhq/sonr.git       # Clone the repository
+git clone https://github.com/onsonr/sonr.git       # Clone the repository
 sh scripts/install.sh                               # Install dependencies
 task                                                # Display the available commands
 ```
@@ -78,8 +79,8 @@ To contribute code to [Sonr](https://sonr.io), you must fork the [Sonr Repositor
 
 Then visit, and edit, any of the following sites:
 
-| Site                                                     | Directory    | Scope name | Description                          | Local development server   |
-| -------------------------------------------------------- | ------------ | ---------- | ------------------------------------ | -------------------------- |
+| Site                                                | Directory    | Scope name | Description                          | Local development server     |
+| --------------------------------------------------- | ------------ | ---------- | ------------------------------------ | ---------------------------- |
 | [supabase.com](https://sonr.io)                     | `/apps/www`  | www        | The main website                     | <http://localhost:3000>      |
 | [supabase.com/dashboard](https://sonr.io/dashboard) | `/studio`    | studio     | Studio dashboard                     | <http://localhost:8082>      |
 | [supabase.com/docs](https://sonr.io/docs)           | `/apps/docs` | docs       | Guides and Reference (Next.js based) | <http://localhost:3001/docs> |
