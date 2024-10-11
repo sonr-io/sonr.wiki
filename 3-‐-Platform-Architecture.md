@@ -1,10 +1,15 @@
-## 1. GoMobile
-- https://medium.com/@matryer/tutorial-calling-go-code-from-swift-on-ios-and-vice-versa-with-gomobile-7925620c17a4
+# Platform Architecture
 
-## 2. Libp2p
-- https://github.com/libp2p/go-libp2p-pubsub
-- https://docs.libp2p.io/concepts/publish-subscribe/
-- https://github.com/libp2p/go-libp2p-examples/tree/master/pubsub/chat
-- https://github.com/libp2p/specs/blob/master/rendezvous/README.md
-- https://github.com/ipfs/go-ipfs/blob/master/core/bootstrap/bootstrap.go
-- **Complete Concept Reference**: https://simpleaswater.com/libp2p/
+## Overview
+
+Sonr is a decentralized platform that allows users to create and manage their own decentralized identity.
+
+## Blockchain (Sonr)
+
+Sonr stores Decentralized Identifiers (DIDs) on its Cosmos-sdk based blockchain. The blockchain's role is to act as the
+persistent pointer store for locations of User owned data.
+
+## User Key Vault (Motr)
+
+The Motr node is a service-worker which functions as a personal encrypted key-enclave for users stored on IPFS. They can be allocated and persisted on the
+Sonr blockchain for Smart Wallet functionality.
