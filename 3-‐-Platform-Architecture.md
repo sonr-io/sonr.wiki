@@ -1,7 +1,5 @@
 # Platform Architecture
 
-## Overview
-
 Sonr is a decentralized platform that allows users to create and manage their own decentralized identity.
 
 ## Blockchain (Sonr)
