@@ -14,3 +14,8 @@ Sonr blockchain for Smart Wallet functionality.
 
 The Hway protocol is a network proxy which routes network requests to the appropriate service endpoint. This is used for seamless communication between
 Blockchain Nodes, Decentralized Applications, and User Nodes.
+
+# Design System: Nebula
+
+Built with Golang-Templ, TailwindCSS, HTMX, and Service Workers - Nebula is a component library which allows for
+consistent UX across the entire ecosystem.
