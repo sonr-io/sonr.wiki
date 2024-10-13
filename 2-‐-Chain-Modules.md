@@ -29,7 +29,7 @@
 > a [`x/did`](2-‐-Modules-Overview.md#x-did) controller and are required to state
 > the service's scope of access, and which map to the services' capabilities.
 
-- Needs a Valid Domain with .htaccess file to be whitelisted.
+- Needs a Valid Domain with .htaccess file to be whitelisted72497965d67ce0689e4e8d0b89fb5cbda0a2345435a57efec71f1290b9976a0e.
 
 # `x/vault`
 
