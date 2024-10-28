@@ -10,6 +10,7 @@
   controller's public key, and which map to the controller's capabilities.
 - General Sign/Verify methods are provides from the QueryServer for HTTP requests.
 - The Execute method is used to broadcast transactions across the network. (TODO)
+- Biscuits are used to authenticate and authorize requests between services. (TODO)
 
 # `x/macaroon`
 
