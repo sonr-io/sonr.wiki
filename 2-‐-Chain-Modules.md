@@ -14,6 +14,18 @@
 - The Execute method is used to broadcast transactions across the network. (TODO)
 - Biscuits are used to authenticate and authorize requests between services. (TODO)
 
+### References
+
+- [State](https://github.com/onsonr/sonr/tree/develop/x/did#state)
+- [State Transitions](https://github.com/onsonr/sonr/tree/develop/x/did#state-transitions)
+- [Messages](https://github.com/onsonr/sonr/tree/develop/x/did#messages)
+- [Queries](https://github.com/onsonr/sonr/tree/develop/x/did#query)
+- [Params](https://github.com/onsonr/sonr/tree/develop/x/did#params)
+- [Client](https://github.com/onsonr/sonr/tree/develop/x/did#client)
+- [Future Improvements](https://github.com/onsonr/sonr/tree/develop/x/did#future-improvements)
+- [Tests](https://github.com/onsonr/sonr/tree/develop/x/did#tests)
+- [Appendix](https://github.com/onsonr/sonr/tree/develop/x/did#appendix)
+
 ---
 
 ## `x/macaroon`
@@ -27,6 +39,18 @@
 - On Controller creation, a macaroon is created with an admin scope and a default expiry of _315,569,520 blocks (or ~10 years)_.
 - On Service registration, a macaroon is created with a service scope and a default expiry of _31,556,952 blocks (or ~1 year)_.
 - Macaroons contain the scope of access for a service and the expiry of the permissions in `blockHeight`.
+
+### References
+
+- [State](https://github.com/onsonr/sonr/tree/develop/x/macaroon#state)
+- [State Transitions](https://github.com/onsonr/sonr/tree/develop/x/macaroon#state-transitions)
+- [Messages](https://github.com/onsonr/sonr/tree/develop/x/macaroon#messages)
+- [Queries](https://github.com/onsonr/sonr/tree/develop/x/macaroon#query)
+- [Params](https://github.com/onsonr/sonr/tree/develop/x/macaroon#params)
+- [Client](https://github.com/onsonr/sonr/tree/develop/x/macaroon#client)
+- [Future Improvements](https://github.com/onsonr/sonr/tree/develop/x/macaroon#future-improvements)
+- [Tests](https://github.com/onsonr/sonr/tree/develop/x/macaroon#tests)
+- [Appendix](https://github.com/onsonr/sonr/tree/develop/x/macaroon#appendix)
 
 ---
 
@@ -42,6 +66,18 @@
 
 - Needs a Valid Domain with .htaccess file to be whitelisted.
 
+### References
+
+- [State](https://github.com/onsonr/sonr/tree/develop/x/service#state)
+- [State Transitions](https://github.com/onsonr/sonr/tree/develop/x/service#state-transitions)
+- [Messages](https://github.com/onsonr/sonr/tree/develop/x/service#messages)
+- [Queries](https://github.com/onsonr/sonr/tree/develop/x/service#query)
+- [Params](https://github.com/onsonr/sonr/tree/develop/x/service#params)
+- [Client](https://github.com/onsonr/sonr/tree/develop/x/service#client)
+- [Future Improvements](https://github.com/onsonr/sonr/tree/develop/x/service#future-improvements)
+- [Tests](https://github.com/onsonr/sonr/tree/develop/x/service#tests)
+- [Appendix](https://github.com/onsonr/sonr/tree/develop/x/service#appendix)
+
 ---
 
 ## `x/vault`
@@ -55,4 +91,14 @@
 - Vaults can be created by anyone, but efforts are made to restrict 1 per user.
 - Vaults are stored in IPFS and when claimed, the bech32 Sonr Address is pinned to IPFS.
 
----
+### References
+
+- [State](https://github.com/onsonr/sonr/tree/develop/x/vault#state)
+- [State Transitions](https://github.com/onsonr/sonr/tree/develop/x/vault#state-transitions)
+- [Messages](https://github.com/onsonr/sonr/tree/develop/x/vault#messages)
+- [Queries](https://github.com/onsonr/sonr/tree/develop/x/vault#query)
+- [Params](https://github.com/onsonr/sonr/tree/develop/x/vault#params)
+- [Client](https://github.com/onsonr/sonr/tree/develop/x/vault#client)
+- [Future Improvements](https://github.com/onsonr/sonr/tree/develop/x/vault#future-improvements)
+- [Tests](https://github.com/onsonr/sonr/tree/develop/x/vault#tests)
+- [Appendix](https://github.com/onsonr/sonr/tree/develop/x/vault#appendix)
